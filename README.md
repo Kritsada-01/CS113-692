@@ -3,6 +3,7 @@
 
 ## WEEK 1
 เอาไฟล์ขึ้น github
-
+เรียน primitive data type
+%d = int , %ld = long , %f = float , %lf = double , %u = unsigned , %lld = long long , %S = char
 
 ## WEEK 2
